@@ -7,9 +7,11 @@
 | Learning paradigm (method) | self_supervised |
 | weights_origin | workshop (trained here) |
 | evidence_level | smoke |
-| S verdict | **fail**, seed repeats 0/1 pass (see table below) |
+| S verdict | **fail**, seed repeats 0/3 pass (see table below) |
 | Training / inference / checkpoint / functional validation | S check only / not_tested / not published / not_tested |
 <!-- registry:end -->
+
+> **Limit of this check:** the small image tokenizer written for it already loses the structure of the scans (autoencoder alone 424, reference 55.7), so the token model could not pass. The result says nothing about the published method.
 
 > **Status: S validation failed.** In our short first-pass check this model did not converge, or did not beat
 > the trivial reference below. The code and the result are published so that the attempt is visible; this is
@@ -45,7 +47,7 @@ Part of the *Physical AI* model library of **Statera-Workshop** (PAI-SG Phase 4)
 | Metric | Frechet distance to val scans, random-network features (lower is better) = **476.0389** (reference: chance / trivial baseline = 55.6778) |
 | Training loss, first 10 % → last 10 % | 6.00195 → 5.58504 |
 | Compute | 0.111 GPU-h on one RTX 4090, seed 777 |
-| Seed repeats (778-781) | 0/1 pass |
+| Seed repeats (778-781) | 0/3 pass |
 
 ![training loss](results/curve.png)
 
