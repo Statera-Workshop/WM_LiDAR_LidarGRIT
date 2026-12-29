@@ -1,0 +1,17 @@
+{
+ "name": "lgen4_lidargrit",
+ "group": "P4_LIDGEN",
+ "stage": "S-train",
+ "verdict": "fail",
+ "reason": "no loss decrease",
+ "metric": "Frechet distance to val scans, random-network features (lower is better)",
+ "value": 476.0389,
+ "chance": 55.6778,
+ "first10_loss": 6.00195,
+ "last10_loss": 5.58504,
+ "gpu_h": 0.111,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-29 11:58",
+ "notes": "LidarGRIT (Haghighi et al. 2024): VQ-VAE with a separate ray-drop mask, masked token transformer with iterative decoding of the latent grid. Workshop: 8 x 64 tokens, 512 codes; other real scans 1.052; autoencoder alone 424.190; nearest train scan MSE 0.566 (real val scans 0.688, a much smaller value would mean copies); 16000 steps, 800 samples; peak VRAM 4.0 GiB; seed 777"
+}
